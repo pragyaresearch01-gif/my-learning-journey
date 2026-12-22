@@ -1,7 +1,6 @@
 # my-learning-journey
 Documenting my journey in Computer Science, Python, C Programming, Artificial Intelligence and Cybersecurity.
-Hello, I'm Pragya! 👋
-
+Hello, I'm Pragya! 
 Computer Science & Engineering Student
 
 I'm a beginner exploring the world of technology, programming, and research.
